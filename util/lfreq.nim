@@ -1,3 +1,4 @@
+{.emit: "#include <stdlib.h>".}
 when not declared(stdin): import std/[syncio, formatfloat]
 import std/[hashes,times,strutils], adix/oats, cligen/[mslice,strUt,osUt],cligen
 
